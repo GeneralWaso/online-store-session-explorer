@@ -1,0 +1,38 @@
+{
+  "dataset_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "raw_row_count": 12330,
+  "duplicates_removed": 125,
+  "clean_row_count": 12205,
+  "random_state": 42,
+  "split_sizes": {
+    "train": 7811,
+    "val": 1953,
+    "test": 2441
+  },
+  "python_version": "3.12.13",
+  "sklearn_version": "1.9.1",
+  "selected_model_name": "Calibrated_LGBM_CatBoost_Duo",
+  "feature_regime": "Tier_2a_Zero_Leakage_Live_Mid_Session",
+  "included_input_columns": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend"
+  ],
+  "excluded_columns": [
+    "PageValues",
+    "BounceRates",
+    "ExitRates"
+  ],
+  "selected_threshold": 0.22
+}

@@ -1,0 +1,244 @@
+{
+  "model_benchmarks_tier2a": {
+    "LogReg": {
+      "train_5fold_cv": {
+        "roc_auc": 0.7514,
+        "pr_auc": 0.3339,
+        "log_loss": 0.3777,
+        "brier_score": 0.1182,
+        "precision": 0.315,
+        "recall": 0.5258,
+        "f1": 0.394
+      },
+      "val": {
+        "roc_auc": 0.7428,
+        "pr_auc": 0.3134,
+        "log_loss": 0.3805,
+        "brier_score": 0.1196,
+        "precision": 0.3035,
+        "recall": 0.5115,
+        "f1": 0.381
+      }
+    },
+    "RandomForest": {
+      "train_5fold_cv": {
+        "roc_auc": 0.7583,
+        "pr_auc": 0.3521,
+        "log_loss": 0.3721,
+        "brier_score": 0.1165,
+        "precision": 0.3238,
+        "recall": 0.5307,
+        "f1": 0.4022
+      },
+      "val": {
+        "roc_auc": 0.7605,
+        "pr_auc": 0.3368,
+        "log_loss": 0.3712,
+        "brier_score": 0.1172,
+        "precision": 0.3153,
+        "recall": 0.5344,
+        "f1": 0.3966
+      }
+    },
+    "HistGB": {
+      "train_5fold_cv": {
+        "roc_auc": 0.7575,
+        "pr_auc": 0.3459,
+        "log_loss": 0.3743,
+        "brier_score": 0.1173,
+        "precision": 0.3229,
+        "recall": 0.5381,
+        "f1": 0.4036
+      },
+      "val": {
+        "roc_auc": 0.7561,
+        "pr_auc": 0.3367,
+        "log_loss": 0.3748,
+        "brier_score": 0.118,
+        "precision": 0.3181,
+        "recall": 0.5246,
+        "f1": 0.396
+      }
+    },
+    "XGBoost": {
+      "train_5fold_cv": {
+        "roc_auc": 0.7595,
+        "pr_auc": 0.3494,
+        "log_loss": 0.3731,
+        "brier_score": 0.1166,
+        "precision": 0.324,
+        "recall": 0.5381,
+        "f1": 0.4044
+      },
+      "val": {
+        "roc_auc": 0.7591,
+        "pr_auc": 0.3424,
+        "log_loss": 0.3727,
+        "brier_score": 0.1172,
+        "precision": 0.3223,
+        "recall": 0.5443,
+        "f1": 0.4049
+      }
+    },
+    "LightGBM": {
+      "train_5fold_cv": {
+        "roc_auc": 0.7624,
+        "pr_auc": 0.3542,
+        "log_loss": 0.3713,
+        "brier_score": 0.1163,
+        "precision": 0.3232,
+        "recall": 0.5405,
+        "f1": 0.4045
+      },
+      "val": {
+        "roc_auc": 0.7629,
+        "pr_auc": 0.3457,
+        "log_loss": 0.3712,
+        "brier_score": 0.117,
+        "precision": 0.3254,
+        "recall": 0.541,
+        "f1": 0.4064
+      }
+    },
+    "CatBoost": {
+      "train_5fold_cv": {
+        "roc_auc": 0.7655,
+        "pr_auc": 0.3613,
+        "log_loss": 0.3696,
+        "brier_score": 0.1157,
+        "precision": 0.3381,
+        "recall": 0.5389,
+        "f1": 0.4155
+      },
+      "val": {
+        "roc_auc": 0.7634,
+        "pr_auc": 0.3495,
+        "log_loss": 0.3715,
+        "brier_score": 0.1168,
+        "precision": 0.3279,
+        "recall": 0.5279,
+        "f1": 0.4045
+      }
+    },
+    "Calibrated_LGBM_CatBoost_Duo": {
+      "train_5fold_cv": {
+        "roc_auc": 0.7653,
+        "pr_auc": 0.36,
+        "log_loss": 0.3697,
+        "brier_score": 0.1158,
+        "precision": 0.3277,
+        "recall": 0.5356,
+        "f1": 0.4066
+      },
+      "val": {
+        "roc_auc": 0.7646,
+        "pr_auc": 0.349,
+        "log_loss": 0.3707,
+        "brier_score": 0.1168,
+        "precision": 0.3287,
+        "recall": 0.541,
+        "f1": 0.4089
+      }
+    }
+  },
+  "selected_model_name": "Calibrated_LGBM_CatBoost_Duo",
+  "selected_threshold": 0.22,
+  "input_availability_audit": {
+    "Administrative": {
+      "stage": "live_mid_session",
+      "status": "included",
+      "reason": "Live clickstream counter of account/admin page views."
+    },
+    "Administrative_Duration": {
+      "stage": "live_mid_session",
+      "status": "included",
+      "reason": "Cumulative live dwell seconds on admin pages."
+    },
+    "Informational": {
+      "stage": "live_mid_session",
+      "status": "included",
+      "reason": "Live counter of policy/FAQ/about pages viewed."
+    },
+    "Informational_Duration": {
+      "stage": "live_mid_session",
+      "status": "included",
+      "reason": "Cumulative live dwell seconds on informational pages."
+    },
+    "ProductRelated": {
+      "stage": "live_mid_session",
+      "status": "included",
+      "reason": "Live counter of catalog/product detail pages viewed."
+    },
+    "ProductRelated_Duration": {
+      "stage": "live_mid_session",
+      "status": "included",
+      "reason": "Cumulative live dwell seconds on product pages."
+    },
+    "SpecialDay": {
+      "stage": "session_start",
+      "status": "included",
+      "reason": "Calendar proximity to retail holiday window; known before session."
+    },
+    "Month": {
+      "stage": "session_start",
+      "status": "included",
+      "reason": "Calendar month of visit; known at session start."
+    },
+    "OperatingSystems": {
+      "stage": "session_start",
+      "status": "included",
+      "reason": "Parsed from HTTP User-Agent header on first request."
+    },
+    "Browser": {
+      "stage": "session_start",
+      "status": "included",
+      "reason": "Parsed from HTTP User-Agent header on first request."
+    },
+    "Region": {
+      "stage": "session_start",
+      "status": "included",
+      "reason": "Geo-IP lookup at session start."
+    },
+    "TrafficType": {
+      "stage": "session_start",
+      "status": "included",
+      "reason": "Referrer/UTM acquisition channel at session entry."
+    },
+    "VisitorType": {
+      "stage": "session_start",
+      "status": "included",
+      "reason": "First-party cookie status (New vs Returning) at entry."
+    },
+    "Weekend": {
+      "stage": "session_start",
+      "status": "included",
+      "reason": "Server timestamp weekday/weekend flag at session start."
+    },
+    "BounceRates": {
+      "stage": "historical_ga_aggregate",
+      "status": "excluded_prod_audited_tier1",
+      "reason": "Historical site-level GA bounce average; not an intuitive live form input."
+    },
+    "ExitRates": {
+      "stage": "historical_ga_aggregate",
+      "status": "excluded_prod_audited_tier1",
+      "reason": "Correlates r=0.793 with 1/TotalPages and leaks unlogged transitions/exit realization."
+    },
+    "PageValues": {
+      "stage": "post_hoc_checkout_proxy",
+      "status": "strictly_excluded",
+      "reason": "Post-hoc GA e-commerce goal/transaction value proxy; direct target leakage."
+    },
+    "Revenue": {
+      "stage": "post_session_outcome",
+      "status": "target",
+      "reason": "Binary purchase completion label."
+    }
+  },
+  "tier_definitions": {
+    "Tier_0_Leaky": "All 17 raw features including PageValues (post-hoc checkout value proxy).",
+    "Tier_1_Server_GA": "16 features (drops PageValues; retains historical BounceRates, ExitRates, and server headers).",
+    "Tier_2a_Production": "14 features (drops PageValues, BounceRates, ExitRates; strictly mid-session behavioral + session-start context).",
+    "Tier_2b_Minimal_Form": "10 intuitive form features only (drops PageValues, BounceRates, ExitRates, and HTTP server headers)."
+  }
+}

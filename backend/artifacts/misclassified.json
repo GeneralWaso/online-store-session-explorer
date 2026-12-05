@@ -1,0 +1,2908 @@
+{
+  "threshold": 0.22,
+  "total_false_positives": 400,
+  "total_false_negatives": 164,
+  "exported_count": 50,
+  "examples": [
+    {
+      "session_id": "sess_09878",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.6984,
+      "features": {
+        "Administrative": 11,
+        "Administrative_Duration": 250.25,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 169,
+        "ProductRelated_Duration": 8276.29,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 4,
+        "Browser": 1,
+        "Region": 1,
+        "TrafficType": 8,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.4163,
+          "log_odds_impact": 1.7736,
+          "description": "Month=Nov pushes purchase odds UP (+0.416 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 8276.29,
+          "direction": "up",
+          "prob_impact": 0.3524,
+          "log_odds_impact": 1.4763,
+          "description": "ProductRelated_Duration=8276.29 pushes purchase odds UP (+0.352 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 169,
+          "direction": "up",
+          "prob_impact": 0.329,
+          "log_odds_impact": 1.3746,
+          "description": "ProductRelated=169 pushes purchase odds UP (+0.329 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_08191",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.6466,
+      "features": {
+        "Administrative": 2,
+        "Administrative_Duration": 34.0,
+        "Informational": 2,
+        "Informational_Duration": 9.0,
+        "ProductRelated": 174,
+        "ProductRelated_Duration": 4994.25,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 8,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.4324,
+          "log_odds_impact": 1.9041,
+          "description": "Month=Nov pushes purchase odds UP (+0.432 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 4994.25,
+          "direction": "up",
+          "prob_impact": 0.3863,
+          "log_odds_impact": 1.6484,
+          "description": "ProductRelated_Duration=4994.25 pushes purchase odds UP (+0.386 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 174,
+          "direction": "up",
+          "prob_impact": 0.3151,
+          "log_odds_impact": 1.3057,
+          "description": "ProductRelated=174 pushes purchase odds UP (+0.315 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 4994.25,
+        "target_value": 249.71,
+        "delta": -4744.54,
+        "new_prob": 0.1705,
+        "message": "Decrease ProductRelated_Duration from 4994.25 to 249.71 (-4744.54) to flip prediction to No Purchase (0.1705 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_09871",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.6196,
+      "features": {
+        "Administrative": 9,
+        "Administrative_Duration": 335.17,
+        "Informational": 5,
+        "Informational_Duration": 219.0,
+        "ProductRelated": 107,
+        "ProductRelated_Duration": 6235.07,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 1,
+        "Browser": 1,
+        "Region": 1,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 6235.07,
+          "direction": "up",
+          "prob_impact": 0.4034,
+          "log_odds_impact": 1.7755,
+          "description": "ProductRelated_Duration=6235.07 pushes purchase odds UP (+0.403 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3804,
+          "log_odds_impact": 1.6448,
+          "description": "Month=Nov pushes purchase odds UP (+0.380 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 107,
+          "direction": "up",
+          "prob_impact": 0.3129,
+          "log_odds_impact": 1.3036,
+          "description": "ProductRelated=107 pushes purchase odds UP (+0.313 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 6235.07,
+        "target_value": 623.51,
+        "delta": -5611.56,
+        "new_prob": 0.2179,
+        "message": "Decrease ProductRelated_Duration from 6235.07 to 623.51 (-5611.56) to flip prediction to No Purchase (0.2179 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_09611",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.6085,
+      "features": {
+        "Administrative": 6,
+        "Administrative_Duration": 634.5,
+        "Informational": 3,
+        "Informational_Duration": 312.75,
+        "ProductRelated": 172,
+        "ProductRelated_Duration": 7017.19,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 4,
+        "Region": 1,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3759,
+          "log_odds_impact": 1.6349,
+          "description": "Month=Nov pushes purchase odds UP (+0.376 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 7017.19,
+          "direction": "up",
+          "prob_impact": 0.3533,
+          "log_odds_impact": 1.512,
+          "description": "ProductRelated_Duration=7017.19 pushes purchase odds UP (+0.353 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 172,
+          "direction": "up",
+          "prob_impact": 0.2899,
+          "log_odds_impact": 1.2011,
+          "description": "ProductRelated=172 pushes purchase odds UP (+0.290 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 7017.19,
+        "target_value": 350.86,
+        "delta": -6666.33,
+        "new_prob": 0.1929,
+        "message": "Decrease ProductRelated_Duration from 7017.19 to 350.86 (-6666.33) to flip prediction to No Purchase (0.1929 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_08287",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.6006,
+      "features": {
+        "Administrative": 9,
+        "Administrative_Duration": 223.0,
+        "Informational": 1,
+        "Informational_Duration": 93.0,
+        "ProductRelated": 76,
+        "ProductRelated_Duration": 2893.94,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 1,
+        "Browser": 2,
+        "Region": 3,
+        "TrafficType": 8,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 2893.94,
+          "direction": "up",
+          "prob_impact": 0.3521,
+          "log_odds_impact": 1.5146,
+          "description": "ProductRelated_Duration=2893.94 pushes purchase odds UP (+0.352 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.2865,
+          "log_odds_impact": 1.189,
+          "description": "Month=Nov pushes purchase odds UP (+0.287 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 76,
+          "direction": "up",
+          "prob_impact": 0.2648,
+          "log_odds_impact": 1.0898,
+          "description": "ProductRelated=76 pushes purchase odds UP (+0.265 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 2893.94,
+        "target_value": 289.39,
+        "delta": -2604.55,
+        "new_prob": 0.1582,
+        "message": "Decrease ProductRelated_Duration from 2893.94 to 289.39 (-2604.55) to flip prediction to No Purchase (0.1582 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_08028",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5987,
+      "features": {
+        "Administrative": 5,
+        "Administrative_Duration": 150.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 135,
+        "ProductRelated_Duration": 4966.52,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 1,
+        "Browser": 1,
+        "Region": 2,
+        "TrafficType": 10,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 4966.52,
+          "direction": "up",
+          "prob_impact": 0.3786,
+          "log_odds_impact": 1.6649,
+          "description": "ProductRelated_Duration=4966.52 pushes purchase odds UP (+0.379 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3711,
+          "log_odds_impact": 1.6219,
+          "description": "Month=Nov pushes purchase odds UP (+0.371 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 135,
+          "direction": "up",
+          "prob_impact": 0.3286,
+          "log_odds_impact": 1.3941,
+          "description": "ProductRelated=135 pushes purchase odds UP (+0.329 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 4966.52,
+        "target_value": 496.65,
+        "delta": -4469.87,
+        "new_prob": 0.2017,
+        "message": "Decrease ProductRelated_Duration from 4966.52 to 496.65 (-4469.87) to flip prediction to No Purchase (0.2017 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_08602",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5984,
+      "features": {
+        "Administrative": 4,
+        "Administrative_Duration": 68.5,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 152,
+        "ProductRelated_Duration": 5426.82,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 4,
+        "TrafficType": 10,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 5426.82,
+          "direction": "up",
+          "prob_impact": 0.3793,
+          "log_odds_impact": 1.6695,
+          "description": "ProductRelated_Duration=5426.82 pushes purchase odds UP (+0.379 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3737,
+          "log_odds_impact": 1.6374,
+          "description": "Month=Nov pushes purchase odds UP (+0.374 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 152,
+          "direction": "up",
+          "prob_impact": 0.3339,
+          "log_odds_impact": 1.4214,
+          "description": "ProductRelated=152 pushes purchase odds UP (+0.334 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 5426.82,
+        "target_value": 542.68,
+        "delta": -4884.14,
+        "new_prob": 0.2074,
+        "message": "Decrease ProductRelated_Duration from 5426.82 to 542.68 (-4884.14) to flip prediction to No Purchase (0.2074 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_10212",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5936,
+      "features": {
+        "Administrative": 12,
+        "Administrative_Duration": 1449.67,
+        "Informational": 4,
+        "Informational_Duration": 559.08,
+        "ProductRelated": 127,
+        "ProductRelated_Duration": 4876.01,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3573,
+          "log_odds_impact": 1.552,
+          "description": "Month=Nov pushes purchase odds UP (+0.357 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 4876.01,
+          "direction": "up",
+          "prob_impact": 0.336,
+          "log_odds_impact": 1.4372,
+          "description": "ProductRelated_Duration=4876.01 pushes purchase odds UP (+0.336 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 127,
+          "direction": "up",
+          "prob_impact": 0.2597,
+          "log_odds_impact": 1.0694,
+          "description": "ProductRelated=127 pushes purchase odds UP (+0.260 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 4876.01,
+        "target_value": 243.8,
+        "delta": -4632.21,
+        "new_prob": 0.1888,
+        "message": "Decrease ProductRelated_Duration from 4876.01 to 243.8 (-4632.21) to flip prediction to No Purchase (0.1888 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_09975",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.581,
+      "features": {
+        "Administrative": 8,
+        "Administrative_Duration": 105.0,
+        "Informational": 1,
+        "Informational_Duration": 24.5,
+        "ProductRelated": 70,
+        "ProductRelated_Duration": 5778.97,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 8,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 5778.97,
+          "direction": "up",
+          "prob_impact": 0.3277,
+          "log_odds_impact": 1.4081,
+          "description": "ProductRelated_Duration=5778.97 pushes purchase odds UP (+0.328 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3199,
+          "log_odds_impact": 1.3673,
+          "description": "Month=Nov pushes purchase odds UP (+0.320 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 70,
+          "direction": "up",
+          "prob_impact": 0.243,
+          "log_odds_impact": 0.9992,
+          "description": "ProductRelated=70 pushes purchase odds UP (+0.243 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 5778.97,
+        "target_value": 288.95,
+        "delta": -5490.02,
+        "new_prob": 0.1616,
+        "message": "Decrease ProductRelated_Duration from 5778.97 to 288.95 (-5490.02) to flip prediction to No Purchase (0.1616 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_09479",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5732,
+      "features": {
+        "Administrative": 9,
+        "Administrative_Duration": 145.77,
+        "Informational": 8,
+        "Informational_Duration": 408.5,
+        "ProductRelated": 139,
+        "ProductRelated_Duration": 6566.87,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 3,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3587,
+          "log_odds_impact": 1.593,
+          "description": "Month=Nov pushes purchase odds UP (+0.359 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 6566.87,
+          "direction": "up",
+          "prob_impact": 0.3531,
+          "log_odds_impact": 1.5601,
+          "description": "ProductRelated_Duration=6566.87 pushes purchase odds UP (+0.353 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 139,
+          "direction": "up",
+          "prob_impact": 0.2715,
+          "log_odds_impact": 1.1339,
+          "description": "ProductRelated=139 pushes purchase odds UP (+0.271 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 6566.87,
+        "target_value": 328.34,
+        "delta": -6238.53,
+        "new_prob": 0.1742,
+        "message": "Decrease ProductRelated_Duration from 6566.87 to 328.34 (-6238.53) to flip prediction to No Purchase (0.1742 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_05093",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.566,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 12,
+        "ProductRelated_Duration": 582.5,
+        "SpecialDay": 0.0,
+        "Month": "May",
+        "OperatingSystems": 2,
+        "Browser": 4,
+        "Region": 4,
+        "TrafficType": 2,
+        "VisitorType": "New_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "VisitorType",
+          "value": "New_Visitor",
+          "direction": "up",
+          "prob_impact": 0.3805,
+          "log_odds_impact": 1.7452,
+          "description": "VisitorType=New_Visitor pushes purchase odds UP (+0.381 prob vs baseline)"
+        },
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "up",
+          "prob_impact": 0.1102,
+          "log_odds_impact": 0.4429,
+          "description": "Administrative=0 pushes purchase odds UP (+0.110 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 12,
+          "direction": "up",
+          "prob_impact": 0.0282,
+          "log_odds_impact": 0.1141,
+          "description": "ProductRelated=12 pushes purchase odds UP (+0.028 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated",
+        "current_value": 12,
+        "target_value": 3,
+        "delta": -9,
+        "new_prob": 0.1977,
+        "message": "Decrease ProductRelated from 12 to 3 (-9) to flip prediction to No Purchase (0.1977 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_12056",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.563,
+      "features": {
+        "Administrative": 10,
+        "Administrative_Duration": 298.58,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 210,
+        "ProductRelated_Duration": 8115.85,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3879,
+          "log_odds_impact": 1.8033,
+          "description": "Month=Nov pushes purchase odds UP (+0.388 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 8115.85,
+          "direction": "up",
+          "prob_impact": 0.3606,
+          "log_odds_impact": 1.625,
+          "description": "ProductRelated_Duration=8115.85 pushes purchase odds UP (+0.361 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 210,
+          "direction": "up",
+          "prob_impact": 0.2812,
+          "log_odds_impact": 1.1888,
+          "description": "ProductRelated=210 pushes purchase odds UP (+0.281 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 8115.85,
+        "target_value": 405.79,
+        "delta": -7710.06,
+        "new_prob": 0.1665,
+        "message": "Decrease ProductRelated_Duration from 8115.85 to 405.79 (-7710.06) to flip prediction to No Purchase (0.1665 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_09394",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5573,
+      "features": {
+        "Administrative": 5,
+        "Administrative_Duration": 122.1,
+        "Informational": 3,
+        "Informational_Duration": 158.5,
+        "ProductRelated": 167,
+        "ProductRelated_Duration": 8701.85,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3902,
+          "log_odds_impact": 1.8364,
+          "description": "Month=Nov pushes purchase odds UP (+0.390 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 8701.85,
+          "direction": "up",
+          "prob_impact": 0.3577,
+          "log_odds_impact": 1.6187,
+          "description": "ProductRelated_Duration=8701.85 pushes purchase odds UP (+0.358 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 167,
+          "direction": "up",
+          "prob_impact": 0.2825,
+          "log_odds_impact": 1.2003,
+          "description": "ProductRelated=167 pushes purchase odds UP (+0.282 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 8701.85,
+        "target_value": 435.09,
+        "delta": -8266.76,
+        "new_prob": 0.1591,
+        "message": "Decrease ProductRelated_Duration from 8701.85 to 435.09 (-8266.76) to flip prediction to No Purchase (0.1591 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_11855",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5556,
+      "features": {
+        "Administrative": 10,
+        "Administrative_Duration": 155.85,
+        "Informational": 4,
+        "Informational_Duration": 155.38,
+        "ProductRelated": 128,
+        "ProductRelated_Duration": 4391.88,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 1,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 4391.88,
+          "direction": "up",
+          "prob_impact": 0.3749,
+          "log_odds_impact": 1.7349,
+          "description": "ProductRelated_Duration=4391.88 pushes purchase odds UP (+0.375 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3727,
+          "log_odds_impact": 1.7204,
+          "description": "Month=Nov pushes purchase odds UP (+0.373 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 128,
+          "direction": "up",
+          "prob_impact": 0.2939,
+          "log_odds_impact": 1.2604,
+          "description": "ProductRelated=128 pushes purchase odds UP (+0.294 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 4391.88,
+        "target_value": 439.19,
+        "delta": -3952.69,
+        "new_prob": 0.1472,
+        "message": "Decrease ProductRelated_Duration from 4391.88 to 439.19 (-3952.69) to flip prediction to No Purchase (0.1472 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_09991",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5543,
+      "features": {
+        "Administrative": 6,
+        "Administrative_Duration": 149.76,
+        "Informational": 3,
+        "Informational_Duration": 267.25,
+        "ProductRelated": 120,
+        "ProductRelated_Duration": 3934.2,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 4,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 3934.2,
+          "direction": "up",
+          "prob_impact": 0.3392,
+          "log_odds_impact": 1.5123,
+          "description": "ProductRelated_Duration=3934.2 pushes purchase odds UP (+0.339 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3312,
+          "log_odds_impact": 1.466,
+          "description": "Month=Nov pushes purchase odds UP (+0.331 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 120,
+          "direction": "up",
+          "prob_impact": 0.3004,
+          "log_odds_impact": 1.2959,
+          "description": "ProductRelated=120 pushes purchase odds UP (+0.300 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 3934.2,
+        "target_value": 393.42,
+        "delta": -3540.78,
+        "new_prob": 0.1854,
+        "message": "Decrease ProductRelated_Duration from 3934.2 to 393.42 (-3540.78) to flip prediction to No Purchase (0.1854 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_09835",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5533,
+      "features": {
+        "Administrative": 10,
+        "Administrative_Duration": 175.33,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 88,
+        "ProductRelated_Duration": 2638.24,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 1,
+        "Browser": 1,
+        "Region": 8,
+        "TrafficType": 10,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 2638.24,
+          "direction": "up",
+          "prob_impact": 0.3503,
+          "log_odds_impact": 1.5815,
+          "description": "ProductRelated_Duration=2638.24 pushes purchase odds UP (+0.350 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3115,
+          "log_odds_impact": 1.3568,
+          "description": "Month=Nov pushes purchase odds UP (+0.312 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 88,
+          "direction": "up",
+          "prob_impact": 0.2455,
+          "log_odds_impact": 1.0247,
+          "description": "ProductRelated=88 pushes purchase odds UP (+0.246 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 2638.24,
+        "target_value": 263.82,
+        "delta": -2374.42,
+        "new_prob": 0.1347,
+        "message": "Decrease ProductRelated_Duration from 2638.24 to 263.82 (-2374.42) to flip prediction to No Purchase (0.1347 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_09858",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5497,
+      "features": {
+        "Administrative": 10,
+        "Administrative_Duration": 132.72,
+        "Informational": 1,
+        "Informational_Duration": 104.0,
+        "ProductRelated": 103,
+        "ProductRelated_Duration": 3608.35,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 10,
+        "Region": 7,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 3608.35,
+          "direction": "up",
+          "prob_impact": 0.3523,
+          "log_odds_impact": 1.6023,
+          "description": "ProductRelated_Duration=3608.35 pushes purchase odds UP (+0.352 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3438,
+          "log_odds_impact": 1.549,
+          "description": "Month=Nov pushes purchase odds UP (+0.344 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 103,
+          "direction": "up",
+          "prob_impact": 0.2715,
+          "log_odds_impact": 1.1531,
+          "description": "ProductRelated=103 pushes purchase odds UP (+0.272 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 3608.35,
+        "target_value": 360.83,
+        "delta": -3247.52,
+        "new_prob": 0.1488,
+        "message": "Decrease ProductRelated_Duration from 3608.35 to 360.83 (-3247.52) to flip prediction to No Purchase (0.1488 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_11430",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5327,
+      "features": {
+        "Administrative": 10,
+        "Administrative_Duration": 302.08,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 81,
+        "ProductRelated_Duration": 1778.66,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 1,
+        "Browser": 1,
+        "Region": 1,
+        "TrafficType": 8,
+        "VisitorType": "New_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 1778.66,
+          "direction": "up",
+          "prob_impact": 0.2744,
+          "log_odds_impact": 1.1857,
+          "description": "ProductRelated_Duration=1778.66 pushes purchase odds UP (+0.274 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.2356,
+          "log_odds_impact": 0.9922,
+          "description": "Month=Nov pushes purchase odds UP (+0.236 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 8,
+          "direction": "up",
+          "prob_impact": 0.102,
+          "log_odds_impact": 0.4098,
+          "description": "TrafficType=8 pushes purchase odds UP (+0.102 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 1778.66,
+        "target_value": 444.67,
+        "delta": -1333.99,
+        "new_prob": 0.2067,
+        "message": "Decrease ProductRelated_Duration from 1778.66 to 444.67 (-1333.99) to flip prediction to No Purchase (0.2067 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_08783",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5264,
+      "features": {
+        "Administrative": 4,
+        "Administrative_Duration": 95.75,
+        "Informational": 12,
+        "Informational_Duration": 886.25,
+        "ProductRelated": 154,
+        "ProductRelated_Duration": 7838.56,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 3,
+        "Browser": 2,
+        "Region": 6,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3242,
+          "log_odds_impact": 1.4784,
+          "description": "Month=Nov pushes purchase odds UP (+0.324 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 7838.56,
+          "direction": "up",
+          "prob_impact": 0.309,
+          "log_odds_impact": 1.3864,
+          "description": "ProductRelated_Duration=7838.56 pushes purchase odds UP (+0.309 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 154,
+          "direction": "up",
+          "prob_impact": 0.2375,
+          "log_odds_impact": 1.0066,
+          "description": "ProductRelated=154 pushes purchase odds UP (+0.238 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 7838.56,
+        "target_value": 391.93,
+        "delta": -7446.63,
+        "new_prob": 0.1628,
+        "message": "Decrease ProductRelated_Duration from 7838.56 to 391.93 (-7446.63) to flip prediction to No Purchase (0.1628 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_08946",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5263,
+      "features": {
+        "Administrative": 6,
+        "Administrative_Duration": 89.06,
+        "Informational": 2,
+        "Informational_Duration": 888.0,
+        "ProductRelated": 275,
+        "ProductRelated_Duration": 9139.5,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3486,
+          "log_odds_impact": 1.6371,
+          "description": "Month=Nov pushes purchase odds UP (+0.349 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 9139.5,
+          "direction": "up",
+          "prob_impact": 0.3261,
+          "log_odds_impact": 1.4906,
+          "description": "ProductRelated_Duration=9139.5 pushes purchase odds UP (+0.326 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 275,
+          "direction": "up",
+          "prob_impact": 0.2431,
+          "log_odds_impact": 1.034,
+          "description": "ProductRelated=275 pushes purchase odds UP (+0.243 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 9139.5,
+        "target_value": 456.97,
+        "delta": -8682.53,
+        "new_prob": 0.1739,
+        "message": "Decrease ProductRelated_Duration from 9139.5 to 456.97 (-8682.53) to flip prediction to No Purchase (0.1739 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_10730",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5205,
+      "features": {
+        "Administrative": 5,
+        "Administrative_Duration": 58.29,
+        "Informational": 1,
+        "Informational_Duration": 685.25,
+        "ProductRelated": 177,
+        "ProductRelated_Duration": 4041.73,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3502,
+          "log_odds_impact": 1.6654,
+          "description": "Month=Nov pushes purchase odds UP (+0.350 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 4041.73,
+          "direction": "up",
+          "prob_impact": 0.3154,
+          "log_odds_impact": 1.437,
+          "description": "ProductRelated_Duration=4041.73 pushes purchase odds UP (+0.315 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 177,
+          "direction": "up",
+          "prob_impact": 0.2795,
+          "log_odds_impact": 1.2291,
+          "description": "ProductRelated=177 pushes purchase odds UP (+0.279 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 4041.73,
+        "target_value": 404.17,
+        "delta": -3637.56,
+        "new_prob": 0.1766,
+        "message": "Decrease ProductRelated_Duration from 4041.73 to 404.17 (-3637.56) to flip prediction to No Purchase (0.1766 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_06672",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5195,
+      "features": {
+        "Administrative": 12,
+        "Administrative_Duration": 430.16,
+        "Informational": 14,
+        "Informational_Duration": 622.4,
+        "ProductRelated": 85,
+        "ProductRelated_Duration": 3684.86,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 3,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 3684.86,
+          "direction": "up",
+          "prob_impact": 0.296,
+          "log_odds_impact": 1.3235,
+          "description": "ProductRelated_Duration=3684.86 pushes purchase odds UP (+0.296 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.2555,
+          "log_odds_impact": 1.1033,
+          "description": "Month=Nov pushes purchase odds UP (+0.255 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 85,
+          "direction": "up",
+          "prob_impact": 0.2292,
+          "log_odds_impact": 0.9721,
+          "description": "ProductRelated=85 pushes purchase odds UP (+0.229 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 3684.86,
+        "target_value": 368.49,
+        "delta": -3316.37,
+        "new_prob": 0.1858,
+        "message": "Decrease ProductRelated_Duration from 3684.86 to 368.49 (-3316.37) to flip prediction to No Purchase (0.1858 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_08511",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5189,
+      "features": {
+        "Administrative": 6,
+        "Administrative_Duration": 148.21,
+        "Informational": 2,
+        "Informational_Duration": 139.5,
+        "ProductRelated": 98,
+        "ProductRelated_Duration": 3714.35,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 3714.35,
+          "direction": "up",
+          "prob_impact": 0.3228,
+          "log_odds_impact": 1.4863,
+          "description": "ProductRelated_Duration=3714.35 pushes purchase odds UP (+0.323 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3097,
+          "log_odds_impact": 1.4056,
+          "description": "Month=Nov pushes purchase odds UP (+0.310 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 98,
+          "direction": "up",
+          "prob_impact": 0.2835,
+          "log_odds_impact": 1.2538,
+          "description": "ProductRelated=98 pushes purchase odds UP (+0.284 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated",
+        "current_value": 98,
+        "target_value": 10,
+        "delta": -88,
+        "new_prob": 0.2089,
+        "message": "Decrease ProductRelated from 98 to 10 (-88) to flip prediction to No Purchase (0.2089 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_08505",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.5164,
+      "features": {
+        "Administrative": 8,
+        "Administrative_Duration": 199.62,
+        "Informational": 2,
+        "Informational_Duration": 10.0,
+        "ProductRelated": 81,
+        "ProductRelated_Duration": 4272.61,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 4272.61,
+          "direction": "up",
+          "prob_impact": 0.3156,
+          "log_odds_impact": 1.4469,
+          "description": "ProductRelated_Duration=4272.61 pushes purchase odds UP (+0.316 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3066,
+          "log_odds_impact": 1.3918,
+          "description": "Month=Nov pushes purchase odds UP (+0.307 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 81,
+          "direction": "up",
+          "prob_impact": 0.2405,
+          "log_odds_impact": 1.0307,
+          "description": "ProductRelated=81 pushes purchase odds UP (+0.241 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 4272.61,
+        "target_value": 427.26,
+        "delta": -3845.35,
+        "new_prob": 0.1454,
+        "message": "Decrease ProductRelated_Duration from 4272.61 to 427.26 (-3845.35) to flip prediction to No Purchase (0.1454 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_11709",
+      "error_type": "FP",
+      "y_true": 0,
+      "y_pred": 1,
+      "y_prob": 0.516,
+      "features": {
+        "Administrative": 4,
+        "Administrative_Duration": 314.08,
+        "Informational": 2,
+        "Informational_Duration": 27.0,
+        "ProductRelated": 130,
+        "ProductRelated_Duration": 6560.01,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 6560.01,
+          "direction": "up",
+          "prob_impact": 0.3611,
+          "log_odds_impact": 1.761,
+          "description": "ProductRelated_Duration=6560.01 pushes purchase odds UP (+0.361 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.3411,
+          "log_odds_impact": 1.6156,
+          "description": "Month=Nov pushes purchase odds UP (+0.341 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 130,
+          "direction": "up",
+          "prob_impact": 0.2728,
+          "log_odds_impact": 1.1994,
+          "description": "ProductRelated=130 pushes purchase odds UP (+0.273 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated",
+        "current_value": 130,
+        "target_value": 13,
+        "delta": -117,
+        "new_prob": 0.2095,
+        "message": "Decrease ProductRelated from 130 to 13 (-117) to flip prediction to No Purchase (0.2095 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_02732",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0242,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 25,
+        "ProductRelated_Duration": 319.33,
+        "SpecialDay": 0.0,
+        "Month": "May",
+        "OperatingSystems": 2,
+        "Browser": 5,
+        "Region": 5,
+        "TrafficType": 1,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 319.33,
+          "direction": "down",
+          "prob_impact": -0.0471,
+          "log_odds_impact": -1.1305,
+          "description": "ProductRelated_Duration=319.33 pushes purchase odds DOWN (-0.047 prob vs baseline)"
+        },
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0252,
+          "log_odds_impact": -0.7395,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.025 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 25,
+          "direction": "down",
+          "prob_impact": -0.0187,
+          "log_odds_impact": -0.5913,
+          "description": "ProductRelated=25 pushes purchase odds DOWN (-0.019 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_07513",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0273,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 3,
+        "ProductRelated_Duration": 0.0,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 3,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 11,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.062,
+          "log_odds_impact": -1.2493,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.062 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.0192,
+          "log_odds_impact": 1.2303,
+          "description": "Month=Nov pushes purchase odds UP (+0.019 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 0.0,
+          "direction": "down",
+          "prob_impact": -0.0418,
+          "log_odds_impact": -0.972,
+          "description": "ProductRelated_Duration=0.0 pushes purchase odds DOWN (-0.042 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_11681",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0287,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 6,
+        "ProductRelated_Duration": 81.75,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 3,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.0204,
+          "log_odds_impact": 1.2672,
+          "description": "Month=Nov pushes purchase odds UP (+0.020 prob vs baseline)"
+        },
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0598,
+          "log_odds_impact": -1.19,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.060 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 81.75,
+          "direction": "down",
+          "prob_impact": -0.0474,
+          "log_odds_impact": -1.0256,
+          "description": "ProductRelated_Duration=81.75 pushes purchase odds DOWN (-0.047 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_10513",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0339,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 3,
+        "ProductRelated_Duration": 71.17,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 3,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 3,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0791,
+          "log_odds_impact": -1.2889,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.079 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.0212,
+          "log_odds_impact": 1.0051,
+          "description": "Month=Nov pushes purchase odds UP (+0.021 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 3,
+          "direction": "down",
+          "prob_impact": -0.0384,
+          "log_odds_impact": -0.7967,
+          "description": "TrafficType=3 pushes purchase odds DOWN (-0.038 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_02897",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0353,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 22,
+        "ProductRelated_Duration": 355.67,
+        "SpecialDay": 0.8,
+        "Month": "May",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 3,
+        "TrafficType": 4,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0364,
+          "log_odds_impact": -0.746,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.036 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 355.67,
+          "direction": "down",
+          "prob_impact": -0.0282,
+          "log_odds_impact": -0.6167,
+          "description": "ProductRelated_Duration=355.67 pushes purchase odds DOWN (-0.028 prob vs baseline)"
+        },
+        {
+          "feature": "SpecialDay",
+          "value": 0.8,
+          "direction": "down",
+          "prob_impact": -0.0209,
+          "log_odds_impact": -0.4866,
+          "description": "SpecialDay=0.8 pushes purchase odds DOWN (-0.021 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_06131",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0355,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 10,
+        "ProductRelated_Duration": 158.37,
+        "SpecialDay": 0.0,
+        "Month": "Jul",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 1,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0754,
+          "log_odds_impact": -1.2205,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.075 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 158.37,
+          "direction": "down",
+          "prob_impact": -0.0541,
+          "log_odds_impact": -0.9839,
+          "description": "ProductRelated_Duration=158.37 pushes purchase odds DOWN (-0.054 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 1,
+          "direction": "down",
+          "prob_impact": -0.031,
+          "log_odds_impact": -0.6599,
+          "description": "TrafficType=1 pushes purchase odds DOWN (-0.031 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_02617",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0436,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 25,
+        "ProductRelated_Duration": 417.97,
+        "SpecialDay": 1.0,
+        "Month": "May",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 9,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0396,
+          "log_odds_impact": -0.6879,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.040 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 417.97,
+          "direction": "down",
+          "prob_impact": -0.029,
+          "log_odds_impact": -0.5397,
+          "description": "ProductRelated_Duration=417.97 pushes purchase odds DOWN (-0.029 prob vs baseline)"
+        },
+        {
+          "feature": "SpecialDay",
+          "value": 1.0,
+          "direction": "down",
+          "prob_impact": -0.0277,
+          "log_odds_impact": -0.5208,
+          "description": "SpecialDay=1.0 pushes purchase odds DOWN (-0.028 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_07093",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0499,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 9,
+        "ProductRelated_Duration": 153.2,
+        "SpecialDay": 0.0,
+        "Month": "Aug",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 7,
+        "TrafficType": 13,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Month",
+          "value": "Aug",
+          "direction": "up",
+          "prob_impact": 0.0367,
+          "log_odds_impact": 1.3617,
+          "description": "Month=Aug pushes purchase odds UP (+0.037 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 13,
+          "direction": "down",
+          "prob_impact": -0.1016,
+          "log_odds_impact": -1.223,
+          "description": "TrafficType=13 pushes purchase odds DOWN (-0.102 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 153.2,
+          "direction": "down",
+          "prob_impact": -0.0458,
+          "log_odds_impact": -0.6996,
+          "description": "ProductRelated_Duration=153.2 pushes purchase odds DOWN (-0.046 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_11512",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0536,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 6,
+        "ProductRelated_Duration": 529.5,
+        "SpecialDay": 0.0,
+        "Month": "Dec",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 2,
+        "TrafficType": 1,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0601,
+          "log_odds_impact": -0.8172,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.060 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 1,
+          "direction": "down",
+          "prob_impact": -0.0417,
+          "log_odds_impact": -0.6205,
+          "description": "TrafficType=1 pushes purchase odds DOWN (-0.042 prob vs baseline)"
+        },
+        {
+          "feature": "Administrative_Duration",
+          "value": 0.0,
+          "direction": "down",
+          "prob_impact": -0.0109,
+          "log_odds_impact": -0.1964,
+          "description": "Administrative_Duration=0.0 pushes purchase odds DOWN (-0.011 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_04769",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0593,
+      "features": {
+        "Administrative": 8,
+        "Administrative_Duration": 121.17,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 70,
+        "ProductRelated_Duration": 961.55,
+        "SpecialDay": 0.4,
+        "Month": "May",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 2,
+        "TrafficType": 3,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated",
+          "value": 70,
+          "direction": "down",
+          "prob_impact": -0.1404,
+          "log_odds_impact": -1.3752,
+          "description": "ProductRelated=70 pushes purchase odds DOWN (-0.140 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 3,
+          "direction": "down",
+          "prob_impact": -0.0205,
+          "log_odds_impact": -0.3193,
+          "description": "TrafficType=3 pushes purchase odds DOWN (-0.021 prob vs baseline)"
+        },
+        {
+          "feature": "Administrative",
+          "value": 8,
+          "direction": "up",
+          "prob_impact": 0.0113,
+          "log_odds_impact": 0.2226,
+          "description": "Administrative=8 pushes purchase odds UP (+0.011 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_01920",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0603,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 24,
+        "ProductRelated_Duration": 580.2,
+        "SpecialDay": 0.0,
+        "Month": "Mar",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 1,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0719,
+          "log_odds_impact": -0.8647,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.072 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 1,
+          "direction": "down",
+          "prob_impact": -0.0432,
+          "log_odds_impact": -0.5873,
+          "description": "TrafficType=1 pushes purchase odds DOWN (-0.043 prob vs baseline)"
+        },
+        {
+          "feature": "Administrative_Duration",
+          "value": 0.0,
+          "direction": "down",
+          "prob_impact": -0.0096,
+          "log_odds_impact": -0.1579,
+          "description": "Administrative_Duration=0.0 pushes purchase odds DOWN (-0.010 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_08953",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0611,
+      "features": {
+        "Administrative": 5,
+        "Administrative_Duration": 175.92,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 12,
+        "ProductRelated_Duration": 276.25,
+        "SpecialDay": 0.0,
+        "Month": "Dec",
+        "OperatingSystems": 3,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 3,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 276.25,
+          "direction": "down",
+          "prob_impact": -0.0651,
+          "log_odds_impact": -0.7971,
+          "description": "ProductRelated_Duration=276.25 pushes purchase odds DOWN (-0.065 prob vs baseline)"
+        },
+        {
+          "feature": "OperatingSystems",
+          "value": 3,
+          "direction": "down",
+          "prob_impact": -0.0335,
+          "log_odds_impact": -0.4734,
+          "description": "OperatingSystems=3 pushes purchase odds DOWN (-0.033 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 3,
+          "direction": "down",
+          "prob_impact": -0.0262,
+          "log_odds_impact": -0.3848,
+          "description": "TrafficType=3 pushes purchase odds DOWN (-0.026 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_05113",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0613,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 14,
+        "ProductRelated_Duration": 340.0,
+        "SpecialDay": 0.0,
+        "Month": "May",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 3,
+        "TrafficType": 1,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0752,
+          "log_odds_impact": -0.8842,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.075 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 340.0,
+          "direction": "down",
+          "prob_impact": -0.0332,
+          "log_odds_impact": -0.4688,
+          "description": "ProductRelated_Duration=340.0 pushes purchase odds DOWN (-0.033 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 1,
+          "direction": "down",
+          "prob_impact": -0.0316,
+          "log_odds_impact": -0.4504,
+          "description": "TrafficType=1 pushes purchase odds DOWN (-0.032 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_04552",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0639,
+      "features": {
+        "Administrative": 2,
+        "Administrative_Duration": 58.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 6,
+        "ProductRelated_Duration": 245.0,
+        "SpecialDay": 1.0,
+        "Month": "May",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 3,
+        "TrafficType": 3,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated",
+          "value": 6,
+          "direction": "up",
+          "prob_impact": 0.0336,
+          "log_odds_impact": 0.7823,
+          "description": "ProductRelated=6 pushes purchase odds UP (+0.034 prob vs baseline)"
+        },
+        {
+          "feature": "SpecialDay",
+          "value": 1.0,
+          "direction": "down",
+          "prob_impact": -0.0349,
+          "log_odds_impact": -0.4737,
+          "description": "SpecialDay=1.0 pushes purchase odds DOWN (-0.035 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 245.0,
+          "direction": "down",
+          "prob_impact": -0.0232,
+          "log_odds_impact": -0.3343,
+          "description": "ProductRelated_Duration=245.0 pushes purchase odds DOWN (-0.023 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_04061",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0685,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 8,
+        "ProductRelated_Duration": 710.0,
+        "SpecialDay": 0.8,
+        "Month": "May",
+        "OperatingSystems": 1,
+        "Browser": 1,
+        "Region": 6,
+        "TrafficType": 4,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0599,
+          "log_odds_impact": -0.695,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.060 prob vs baseline)"
+        },
+        {
+          "feature": "SpecialDay",
+          "value": 0.8,
+          "direction": "down",
+          "prob_impact": -0.0325,
+          "log_odds_impact": -0.4236,
+          "description": "SpecialDay=0.8 pushes purchase odds DOWN (-0.032 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 4,
+          "direction": "down",
+          "prob_impact": -0.0187,
+          "log_odds_impact": -0.2614,
+          "description": "TrafficType=4 pushes purchase odds DOWN (-0.019 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_09646",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0691,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 41,
+        "ProductRelated_Duration": 898.15,
+        "SpecialDay": 0.0,
+        "Month": "Dec",
+        "OperatingSystems": 2,
+        "Browser": 5,
+        "Region": 3,
+        "TrafficType": 1,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0784,
+          "log_odds_impact": -0.8464,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.078 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 1,
+          "direction": "down",
+          "prob_impact": -0.0426,
+          "log_odds_impact": -0.5273,
+          "description": "TrafficType=1 pushes purchase odds DOWN (-0.043 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 898.15,
+          "direction": "up",
+          "prob_impact": 0.0193,
+          "log_odds_impact": 0.3476,
+          "description": "ProductRelated_Duration=898.15 pushes purchase odds UP (+0.019 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_01861",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0696,
+      "features": {
+        "Administrative": 4,
+        "Administrative_Duration": 99.5,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 16,
+        "ProductRelated_Duration": 315.17,
+        "SpecialDay": 0.0,
+        "Month": "Mar",
+        "OperatingSystems": 1,
+        "Browser": 1,
+        "Region": 6,
+        "TrafficType": 3,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 315.17,
+          "direction": "down",
+          "prob_impact": -0.1076,
+          "log_odds_impact": -1.0579,
+          "description": "ProductRelated_Duration=315.17 pushes purchase odds DOWN (-0.108 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 3,
+          "direction": "down",
+          "prob_impact": -0.0315,
+          "log_odds_impact": -0.4076,
+          "description": "TrafficType=3 pushes purchase odds DOWN (-0.031 prob vs baseline)"
+        },
+        {
+          "feature": "Administrative",
+          "value": 4,
+          "direction": "up",
+          "prob_impact": 0.0163,
+          "log_odds_impact": 0.2851,
+          "description": "Administrative=4 pushes purchase odds UP (+0.016 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_04262",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.07,
+      "features": {
+        "Administrative": 9,
+        "Administrative_Duration": 779.36,
+        "Informational": 4,
+        "Informational_Duration": 163.67,
+        "ProductRelated": 75,
+        "ProductRelated_Duration": 13430.98,
+        "SpecialDay": 0.0,
+        "Month": "May",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 2,
+        "TrafficType": 13,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative_Duration",
+          "value": 779.36,
+          "direction": "up",
+          "prob_impact": 0.0174,
+          "log_odds_impact": 0.3043,
+          "description": "Administrative_Duration=779.36 pushes purchase odds UP (+0.017 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 13430.98,
+          "direction": "up",
+          "prob_impact": 0.0171,
+          "log_odds_impact": 0.2987,
+          "description": "ProductRelated_Duration=13430.98 pushes purchase odds UP (+0.017 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 13,
+          "direction": "down",
+          "prob_impact": -0.02,
+          "log_odds_impact": -0.2726,
+          "description": "TrafficType=13 pushes purchase odds DOWN (-0.020 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_08413",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0713,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 14,
+        "ProductRelated_Duration": 169.92,
+        "SpecialDay": 0.0,
+        "Month": "Nov",
+        "OperatingSystems": 2,
+        "Browser": 2,
+        "Region": 4,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 169.92,
+          "direction": "down",
+          "prob_impact": -0.1484,
+          "log_odds_impact": -1.2999,
+          "description": "ProductRelated_Duration=169.92 pushes purchase odds DOWN (-0.148 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Nov",
+          "direction": "up",
+          "prob_impact": 0.0483,
+          "log_odds_impact": 1.1846,
+          "description": "Month=Nov pushes purchase odds UP (+0.048 prob vs baseline)"
+        },
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0758,
+          "log_odds_impact": -0.8098,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.076 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": true,
+        "feature": "ProductRelated_Duration",
+        "current_value": 169.92,
+        "target_value": 630.0,
+        "delta": 460.08,
+        "new_prob": 0.2252,
+        "message": "Increase ProductRelated_Duration from 169.92 to 630.0 (+460.08) to flip prediction to Purchase (0.2252 vs threshold 0.22)."
+      }
+    },
+    {
+      "session_id": "sess_07625",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0757,
+      "features": {
+        "Administrative": 2,
+        "Administrative_Duration": 110.8,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 6,
+        "ProductRelated_Duration": 85.77,
+        "SpecialDay": 0.0,
+        "Month": "Aug",
+        "OperatingSystems": 1,
+        "Browser": 1,
+        "Region": 1,
+        "TrafficType": 4,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Month",
+          "value": "Aug",
+          "direction": "up",
+          "prob_impact": 0.051,
+          "log_odds_impact": 1.176,
+          "description": "Month=Aug pushes purchase odds UP (+0.051 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 85.77,
+          "direction": "down",
+          "prob_impact": -0.0476,
+          "log_odds_impact": -0.5411,
+          "description": "ProductRelated_Duration=85.77 pushes purchase odds DOWN (-0.048 prob vs baseline)"
+        },
+        {
+          "feature": "Administrative_Duration",
+          "value": 110.8,
+          "direction": "down",
+          "prob_impact": -0.0391,
+          "log_odds_impact": -0.4597,
+          "description": "Administrative_Duration=110.8 pushes purchase odds DOWN (-0.039 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_03096",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0761,
+      "features": {
+        "Administrative": 8,
+        "Administrative_Duration": 236.83,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 20,
+        "ProductRelated_Duration": 411.39,
+        "SpecialDay": 0.0,
+        "Month": "May",
+        "OperatingSystems": 3,
+        "Browser": 2,
+        "Region": 3,
+        "TrafficType": 3,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 411.39,
+          "direction": "down",
+          "prob_impact": -0.0687,
+          "log_odds_impact": -0.7205,
+          "description": "ProductRelated_Duration=411.39 pushes purchase odds DOWN (-0.069 prob vs baseline)"
+        },
+        {
+          "feature": "OperatingSystems",
+          "value": 3,
+          "direction": "down",
+          "prob_impact": -0.0395,
+          "log_odds_impact": -0.4616,
+          "description": "OperatingSystems=3 pushes purchase odds DOWN (-0.040 prob vs baseline)"
+        },
+        {
+          "feature": "Administrative",
+          "value": 8,
+          "direction": "up",
+          "prob_impact": 0.021,
+          "log_odds_impact": 0.3459,
+          "description": "Administrative=8 pushes purchase odds UP (+0.021 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_00937",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0767,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 13,
+        "ProductRelated_Duration": 323.92,
+        "SpecialDay": 0.0,
+        "Month": "Mar",
+        "OperatingSystems": 1,
+        "Browser": 1,
+        "Region": 4,
+        "TrafficType": 10,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0707,
+          "log_odds_impact": -0.733,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.071 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 323.92,
+          "direction": "down",
+          "prob_impact": -0.0639,
+          "log_odds_impact": -0.6779,
+          "description": "ProductRelated_Duration=323.92 pushes purchase odds DOWN (-0.064 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 13,
+          "direction": "up",
+          "prob_impact": 0.0195,
+          "log_odds_impact": 0.3149,
+          "description": "ProductRelated=13 pushes purchase odds UP (+0.020 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_02547",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0775,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 37,
+        "ProductRelated_Duration": 607.47,
+        "SpecialDay": 0.0,
+        "Month": "May",
+        "OperatingSystems": 1,
+        "Browser": 1,
+        "Region": 1,
+        "TrafficType": 2,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": true
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0854,
+          "log_odds_impact": -0.8402,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.085 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated",
+          "value": 37,
+          "direction": "down",
+          "prob_impact": -0.0485,
+          "log_odds_impact": -0.5405,
+          "description": "ProductRelated=37 pushes purchase odds DOWN (-0.049 prob vs baseline)"
+        },
+        {
+          "feature": "OperatingSystems",
+          "value": 1,
+          "direction": "down",
+          "prob_impact": -0.0133,
+          "log_odds_impact": -0.1725,
+          "description": "OperatingSystems=1 pushes purchase odds DOWN (-0.013 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_07003",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0785,
+      "features": {
+        "Administrative": 3,
+        "Administrative_Duration": 75.6,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 122,
+        "ProductRelated_Duration": 1655.57,
+        "SpecialDay": 0.0,
+        "Month": "Aug",
+        "OperatingSystems": 2,
+        "Browser": 10,
+        "Region": 4,
+        "TrafficType": 3,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "ProductRelated",
+          "value": 122,
+          "direction": "down",
+          "prob_impact": -0.1299,
+          "log_odds_impact": -1.1285,
+          "description": "ProductRelated=122 pushes purchase odds DOWN (-0.130 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 3,
+          "direction": "down",
+          "prob_impact": -0.0274,
+          "log_odds_impact": -0.3301,
+          "description": "TrafficType=3 pushes purchase odds DOWN (-0.027 prob vs baseline)"
+        },
+        {
+          "feature": "Month",
+          "value": "Aug",
+          "direction": "up",
+          "prob_impact": 0.0161,
+          "log_odds_impact": 0.2469,
+          "description": "Month=Aug pushes purchase odds UP (+0.016 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    },
+    {
+      "session_id": "sess_08201",
+      "error_type": "FN",
+      "y_true": 1,
+      "y_pred": 0,
+      "y_prob": 0.0814,
+      "features": {
+        "Administrative": 0,
+        "Administrative_Duration": 0.0,
+        "Informational": 0,
+        "Informational_Duration": 0.0,
+        "ProductRelated": 20,
+        "ProductRelated_Duration": 968.75,
+        "SpecialDay": 0.0,
+        "Month": "Dec",
+        "OperatingSystems": 1,
+        "Browser": 2,
+        "Region": 1,
+        "TrafficType": 1,
+        "VisitorType": "Returning_Visitor",
+        "Weekend": false
+      },
+      "top_drivers": [
+        {
+          "feature": "Administrative",
+          "value": 0,
+          "direction": "down",
+          "prob_impact": -0.0965,
+          "log_odds_impact": -0.8933,
+          "description": "Administrative=0 pushes purchase odds DOWN (-0.097 prob vs baseline)"
+        },
+        {
+          "feature": "TrafficType",
+          "value": 1,
+          "direction": "down",
+          "prob_impact": -0.0664,
+          "log_odds_impact": -0.6713,
+          "description": "TrafficType=1 pushes purchase odds DOWN (-0.066 prob vs baseline)"
+        },
+        {
+          "feature": "ProductRelated_Duration",
+          "value": 968.75,
+          "direction": "up",
+          "prob_impact": 0.0174,
+          "log_odds_impact": 0.2587,
+          "description": "ProductRelated_Duration=968.75 pushes purchase odds UP (+0.017 prob vs baseline)"
+        }
+      ],
+      "counterfactual_hint": {
+        "flipped": false,
+        "feature": null,
+        "current_value": null,
+        "target_value": null,
+        "delta": null,
+        "new_prob": null,
+        "message": "No single-feature tweak to ProductRelated, ProductRelated_Duration, or Administrative flips the prediction across threshold 0.22."
+      }
+    }
+  ]
+}
