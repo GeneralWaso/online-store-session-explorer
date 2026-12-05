@@ -1,0 +1,1 @@
+"""Stateless FastAPI server for Online Store Session Explorer."""
